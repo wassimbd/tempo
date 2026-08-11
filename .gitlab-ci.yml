@@ -1,0 +1,22 @@
+image: registry.gitlab.info.uqam.ca/inf31351/docker/base
+
+stages:
+  - build
+  - test
+
+build:
+  stage: build
+  tags:
+    - calcul_runner1
+  script:
+    - make build || strace -f make build
+  artifacts:
+    paths:
+      - bin/tempo
+
+test:
+  stage: test
+  tags:
+    - calcul_runner1
+  script:
+    - make test || strace -f make test

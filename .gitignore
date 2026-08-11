@@ -1,0 +1,14 @@
+# Compilés / artefacts
+bin/
+*.o
+*.out
+src/tempo
+
+# Temp / éditeurs
+*.swp
+*.tmp
+*.bak
+
+# Système
+.DS_Store
+Thumbs.db
